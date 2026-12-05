@@ -13,9 +13,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1434689623983919104",
+    "last_message_id": "1434895148256337920",
     "last_message_text_map": null,
-    "last_message_time": 1796419170904,
+    "last_message_time": 1796468171708,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "league_id": "1312049844910563328",
@@ -2786,7 +2786,6 @@
           "10236",
           "11566",
           "11576",
-          "11603",
           "12481",
           "12517",
           "12533",
@@ -2798,13 +2797,13 @@
           "7588",
           "8155",
           "8167",
+          "9229",
           "WAS"
         ],
         "players_points": {
           "10236": 0.0,
           "11566": 0.0,
           "11576": 0.0,
-          "11603": 0.0,
           "12481": 0.0,
           "12517": 0.0,
           "12533": 0.0,
@@ -2816,6 +2815,7 @@
           "7588": 0.0,
           "8155": 0.0,
           "8167": 0.0,
+          "9229": 0.0,
           "WAS": 0.0
         },
         "points": 0.0,
@@ -8479,7 +8479,7 @@
     "season_type": "regular",
     "week": 13
   },
-  "refreshed_at": "2026-12-05T04:39:11.898409+00:00",
+  "refreshed_at": "2026-12-05T13:47:38.030471+00:00",
   "rosters": [
     {
       "co_owners": null,
@@ -8559,7 +8559,6 @@
         "10236",
         "11566",
         "11576",
-        "11603",
         "12481",
         "12517",
         "12533",
@@ -8571,6 +8570,7 @@
         "7588",
         "8155",
         "8167",
+        "9229",
         "WAS"
       ],
       "reserve": [
@@ -12053,6 +12053,31 @@
       }
     ],
     "13": [
+      {
+        "adds": {
+          "9229": 2
+        },
+        "consenter_ids": [
+          2
+        ],
+        "created": 1796468171687,
+        "creator": "207357359796781056",
+        "draft_picks": [],
+        "drops": {
+          "11603": 2
+        },
+        "leg": 13,
+        "metadata": null,
+        "roster_ids": [
+          2
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1796468171687,
+        "transaction_id": "1434895148168265728",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
       {
         "adds": {
           "6130": 1
