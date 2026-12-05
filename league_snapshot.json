@@ -13,9 +13,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1434895148256337920",
+    "last_message_id": "1435050607542034432",
     "last_message_text_map": null,
-    "last_message_time": 1796468171708,
+    "last_message_time": 1796505236091,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "league_id": "1312049844910563328",
@@ -3101,8 +3101,8 @@
         "players": [
           "10229",
           "11533",
+          "11563",
           "11584",
-          "12540",
           "13269",
           "13346",
           "5872",
@@ -3119,8 +3119,8 @@
         "players_points": {
           "10229": 9.2,
           "11533": 0.0,
+          "11563": 0.0,
           "11584": 0.0,
-          "12540": 0.0,
           "13269": 0.0,
           "13346": 0.0,
           "5872": 0.0,
@@ -8479,7 +8479,7 @@
     "season_type": "regular",
     "week": 13
   },
-  "refreshed_at": "2026-12-05T13:47:38.030471+00:00",
+  "refreshed_at": "2026-12-05T21:44:30.929160+00:00",
   "rosters": [
     {
       "co_owners": null,
@@ -8872,8 +8872,8 @@
       "players": [
         "10229",
         "11533",
+        "11563",
         "11584",
-        "12540",
         "13269",
         "13346",
         "5872",
@@ -12053,6 +12053,52 @@
       }
     ],
     "13": [
+      {
+        "adds": {
+          "11563": 7
+        },
+        "consenter_ids": [
+          7
+        ],
+        "created": 1796505236068,
+        "creator": "720286729042501632",
+        "draft_picks": [],
+        "drops": null,
+        "leg": 13,
+        "metadata": null,
+        "roster_ids": [
+          7
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1796505236068,
+        "transaction_id": "1435050607449763840",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
+      {
+        "adds": null,
+        "consenter_ids": [
+          7
+        ],
+        "created": 1796505171105,
+        "creator": "720286729042501632",
+        "draft_picks": [],
+        "drops": {
+          "12540": 7
+        },
+        "leg": 13,
+        "metadata": null,
+        "roster_ids": [
+          7
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1796505171105,
+        "transaction_id": "1435050334975180800",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
       {
         "adds": {
           "9229": 2
