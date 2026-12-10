@@ -13,9 +13,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1436498068726890496",
+    "last_message_id": "1436537764127457280",
     "last_message_text_map": null,
-    "last_message_time": 1796850337731,
+    "last_message_time": 1796859801851,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "league_id": "1312049844910563328",
@@ -3370,6 +3370,7 @@
           "7526",
           "7553",
           "7569",
+          "8205",
           "8408",
           "9758",
           "9997",
@@ -3386,6 +3387,7 @@
           "7526": 0.0,
           "7553": 0.0,
           "7569": 0.0,
+          "8205": 0.0,
           "8408": 0.0,
           "9758": 0.0,
           "9997": 0.0,
@@ -3898,12 +3900,12 @@
         "roster_id": 9,
         "starters": [
           "12522",
-          "8138",
           "12507",
+          "4866",
           "13279",
           "2216",
           "8131",
-          "4866",
+          "8138",
           "3451",
           "HOU"
         ],
@@ -9113,7 +9115,7 @@
     "season_type": "regular",
     "week": 14
   },
-  "refreshed_at": "2026-12-09T22:08:16.080214+00:00",
+  "refreshed_at": "2026-12-10T10:24:32.842038+00:00",
   "rosters": [
     {
       "co_owners": null,
@@ -9139,6 +9141,7 @@
         "7526",
         "7553",
         "7569",
+        "8205",
         "8408",
         "9758",
         "9997",
@@ -9651,12 +9654,12 @@
       },
       "starters": [
         "12522",
-        "8138",
         "12507",
+        "4866",
         "13279",
         "2216",
         "8131",
-        "4866",
+        "8138",
         "3451",
         "HOU"
       ],
@@ -12216,6 +12219,29 @@
       }
     ],
     "14": [
+      {
+        "adds": {
+          "8205": 1
+        },
+        "consenter_ids": [
+          1
+        ],
+        "created": 1796859801828,
+        "creator": "89449326451245056",
+        "draft_picks": [],
+        "drops": null,
+        "leg": 14,
+        "metadata": null,
+        "roster_ids": [
+          1
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1796859801828,
+        "transaction_id": "1436537764035186688",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
       {
         "adds": null,
         "consenter_ids": [
