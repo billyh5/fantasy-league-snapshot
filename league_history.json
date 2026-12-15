@@ -10,36 +10,56 @@
   "current_season": 2026,
   "current_bonus_awards": {
     "highest_single_week_team_score": {
-      "points": 196.89,
-      "manager": "Thomas",
-      "week": 4
+      "points": 209.58,
+      "team": "5️⃣5️⃣5️⃣5️⃣5️⃣",
+      "roster_id": 6,
+      "week": 8,
+      "status": "open"
     },
     "highest_single_week_player_score": {
-      "points": 49.46,
-      "player": "Drake Maye",
-      "manager": "Jack",
-      "week": 5
+      "points": 53.48,
+      "player": "Joe Burrow",
+      "player_id": "6770",
+      "team": "5️⃣5️⃣5️⃣5️⃣5️⃣",
+      "roster_id": 6,
+      "week": 8,
+      "status": "open"
     },
     "largest_margin_of_victory": {
       "margin": 82.88,
       "winner": "Thomas",
+      "winner_team": "Eat a Bag of Nix",
       "winner_points": 174.28,
       "loser": "Andrew",
+      "loser_team": "Marlburrow Reds",
       "loser_points": 91.4,
-      "week": 2
+      "week": 2,
+      "status": "pending_regular_season_finalization"
     },
     "most_points_scored_in_a_loss": {
-      "points": 179.09,
-      "manager": "Thomas",
-      "opponent": "Kerry",
-      "opponent_points": 183.54,
-      "week": 5
+      "points": 197.53,
+      "team": "Bosa Deez Nuts",
+      "roster_id": 7,
+      "opponent": "5️⃣5️⃣5️⃣5️⃣5️⃣",
+      "opponent_points": 209.58,
+      "week": 8,
+      "status": "open",
+      "new_all_time_record": true
     },
     "highest_total_points_for": {
-      "dynamic_source": "league_snapshot.json standings"
+      "points": 2211.12,
+      "team": "Bosa Deez Nuts",
+      "roster_id": 7,
+      "through_week": 14,
+      "status": "pending_regular_season_finalization"
     },
     "highest_total_points_against": {
-      "dynamic_source": "league_snapshot.json standings"
+      "points": 1913.83,
+      "team": "Bosa Deez Nuts",
+      "roster_id": 7,
+      "through_week": 14,
+      "status": "pending_regular_season_finalization",
+      "new_all_time_record_pending": true
     }
   },
   "all_time_records": {
@@ -66,12 +86,13 @@
       "season": 2019
     },
     "most_points_scored_in_a_loss": {
-      "points": 179.09,
-      "manager": "Thomas",
-      "opponent": "Kerry",
-      "opponent_points": 183.54,
-      "week": 5,
-      "season": 2026
+      "points": 197.53,
+      "team": "Bosa Deez Nuts",
+      "opponent": "5️⃣5️⃣5️⃣5️⃣5️⃣",
+      "opponent_points": 209.58,
+      "week": 8,
+      "season": 2026,
+      "roster_id": 7
     },
     "highest_total_points_for": {
       "points": 2472.14,
@@ -80,7 +101,7 @@
       "season": 2022
     },
     "highest_total_points_against": {
-      "points": 1885.0,
+      "points": 1885,
       "manager": "Billy",
       "through_week": 14,
       "season": 2024
@@ -95,5 +116,29 @@
       "season": 2022,
       "change": "Regular season increased from 13 weeks to 14."
     }
-  ]
+  ],
+  "superseded_all_time_records": {
+    "most_points_scored_in_a_loss": [
+      {
+        "points": 179.09,
+        "manager": "Thomas",
+        "opponent": "Kerry",
+        "opponent_points": 183.54,
+        "week": 5,
+        "season": 2026
+      }
+    ]
+  },
+  "pending_all_time_records": {
+    "highest_total_points_against": {
+      "points": 1913.83,
+      "team": "Bosa Deez Nuts",
+      "through_week": 14,
+      "season": 2026,
+      "previous_record": 1885,
+      "status": "pending_final_sleeper_snapshot"
+    }
+  },
+  "current_awards_computed_at": "2026-12-15",
+  "current_awards_source": "Weeks 1–14 league_snapshot.json matchup scores; Week 14 not yet flagged complete. See postseason_status.json."
 }
