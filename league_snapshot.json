@@ -13,9 +13,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1439761992347848704",
+    "last_message_id": "1441018538469904384",
     "last_message_text_map": null,
-    "last_message_time": 1797628517761,
+    "last_message_time": 1797928101707,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "league_id": "1312049844910563328",
@@ -4853,13 +4853,13 @@
         "points": 0.0,
         "roster_id": 4,
         "starters": [
-          "4892",
+          "3163",
           "11586",
           "8151",
           "7564",
           "12526",
           "4217",
-          "8146",
+          "7611",
           "11792",
           "SEA"
         ],
@@ -10383,7 +10383,7 @@
     "season_type": "regular",
     "week": 16
   },
-  "refreshed_at": "2026-12-22T07:33:46.941798+00:00",
+  "refreshed_at": "2026-12-22T15:19:04.159886+00:00",
   "rosters": [
     {
       "co_owners": null,
@@ -10489,7 +10489,7 @@
         "ppts_decimal": 94,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 921,
+        "waiver_budget_used": 1000,
         "waiver_position": 9,
         "wins": 10
       },
@@ -10615,13 +10615,13 @@
         "wins": 8
       },
       "starters": [
-        "4892",
+        "3163",
         "11586",
         "8151",
         "7564",
         "12526",
         "4217",
-        "8146",
+        "7611",
         "11792",
         "SEA"
       ],
@@ -10735,7 +10735,7 @@
         "ppts_decimal": 69,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 900,
+        "waiver_budget_used": 1000,
         "waiver_position": 1,
         "wins": 8
       },
